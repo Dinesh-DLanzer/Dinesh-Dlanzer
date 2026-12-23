@@ -17,6 +17,7 @@ I take messy, ambiguous customer workflows and ship **hardened, production AI & 
 
 | Project | Stack | What It Does |
 |---|---|---|
+| **[enterprise-rag-eval-kit](https://github.com/Dinesh-DLanzer/enterprise-rag-eval-kit)** | `Python · FastAPI · pgvector · FORCE RLS · OTel · CI Evals` | Multi-tenant, ACL-aware hybrid RAG (`pgvector` + BM25/RRF + reranker) with fail-closed PostgreSQL FORCE RLS, prompt-injection defense, verified citations, and CI-gated regression evals (**0.000 leak rate, 1.000 Recall@5**). |
 | **[Agentic OS](https://dlanzer.com)** *(private)* | `TS · Next.js · Express · Postgres (RLS, pgvector) · Redis · Docker` | Multi-tenant AI CRM & commerce SaaS (**239 Prisma models, 1,100+ tests**): dynamic FORCE RLS, streaming EN/TA/HI voice sales agent + eval harness, LLM circuit breaker & 429 key-rotation failover, MCP server, 30-finding security audit. |
 | **[AI Studio](https://github.com/Dinesh-DLanzer/ai-studio)** *(+ private Cloud)* | `Python · PostgreSQL RLS · Docker` | Open-core AI agent & video-generation engine (**138 Python modules, 160+ tests**) + Cloud control plane with non-superuser RLS role isolation, schema-per-workspace tenancy, and metered billing. |
 | **[OmniLLM-Gateway](https://github.com/Dinesh-DLanzer/OmniLLM-Gateway)** | `Python · LiteLLM · Docker` | OpenAI-compatible multi-provider LLM gateway with model discovery, routing, and fail-closed localhost-bound Docker deployment. |
@@ -38,5 +39,4 @@ I take messy, ambiguous customer workflows and ship **hardened, production AI & 
 
 ### What I'm Building Next
 
-- **`enterprise-rag-eval-kit`** — Hybrid search (`pgvector` + BM25/RRF), reranking, ACL-aware retrieval, CI-gated RAG evals (`Recall@k`, faithfulness, latency/cost budgets), and OpenTelemetry + Langfuse tracing.
 - **`vpc-deploy-blueprint`** — Zero-trust BYOC customer deployment kit using Terraform, private VPC networking, secrets management, managed Postgres, and non-public LLM gateway routing.
